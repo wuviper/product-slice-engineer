@@ -85,8 +85,3 @@ tone alone.
 These are design influences, not bundled dependencies. No third-party skill text
 is redistributed verbatim.
 
-## License
-
-No open-source license has been selected yet. Before public release, choose a
-license deliberately; without one, others generally do not receive permission to
-copy, modify, or redistribute the project.
