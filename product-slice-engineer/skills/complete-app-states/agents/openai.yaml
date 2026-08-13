@@ -1,0 +1,4 @@
+interface:
+  display_name: "Complete App States"
+  short_description: "Cover permissions, async states, and failures"
+  default_prompt: "Use $complete-app-states to review this application flow for missing user-visible states."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shape Product Slice"
+  short_description: "Turn vague requests into vertical slices"
+  default_prompt: "Use $shape-product-slice to turn this feature request into the smallest complete vertical slice."

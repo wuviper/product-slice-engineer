@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prove Release Readiness"
+  short_description: "Verify behavior, rollout, and rollback evidence"
+  default_prompt: "Use $prove-release-readiness to determine whether this feature is ready to release."
